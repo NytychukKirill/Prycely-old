@@ -15,9 +15,9 @@ namespace Prycely.Models
         public bool IsAvailable { get; set; } = true;
 
         public Guid ProductId { get; set; }
-        public Product Product { get; set; } = new Product();
+        public Product Product { get; set; } = null!;
 
         public Guid StoreId { get; set; }
-        public Store Store { get; set; } = new Store();
+        public Store Store { get; set; } = null!;
     }
 }

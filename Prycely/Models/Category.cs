@@ -10,7 +10,7 @@ namespace Prycely.Models
         [MaxLength(150)]
         public string Name { get; set; } = string.Empty;
         public Guid? ParentId { get; set; }
-        public Category Parent { get; set; } = new Category();
+        public Category? Parent { get; set; } 
         public ICollection<Category> SubCategories { get; set; } = new List<Category>();
 
         public ICollection<Product> Products { get; set; } = new List<Product>();

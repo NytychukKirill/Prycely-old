@@ -11,6 +11,6 @@ namespace Prycely.Models
         public string Code { get; set; } = string.Empty;
 
         public Guid ProductId { get; set; }
-        public Product Product { get; set; } = new Product();
+        public Product Product { get; set; } = null!;
     }
 }

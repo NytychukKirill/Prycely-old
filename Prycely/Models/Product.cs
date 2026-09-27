@@ -15,7 +15,7 @@ namespace Prycely.Models
         public string Title { get; set; } = string.Empty;
 
         public Guid? CategoryId { get; set; }
-        public Category Category { get; set; } = new Category();
+        public Category? Category { get; set; } 
 
         public ICollection<ProductBarcode> Barcodes { get; set; } = new List<ProductBarcode>();
         public ICollection<PriceRecord> Prices { get; set; } = new List<PriceRecord>();

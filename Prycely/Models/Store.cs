@@ -10,8 +10,8 @@ namespace Prycely.Models
         [MaxLength(100)]
         public string Name { get; set; } = string.Empty;
 
-        public Guid CityID { get; set; }
-        public City City { get; set; } = new City();
+        public Guid CityId { get; set; }
+        public City City { get; set; } = null!;
 
         public ICollection<PriceRecord> Prices { get; set; } = new List<PriceRecord>();
     }
