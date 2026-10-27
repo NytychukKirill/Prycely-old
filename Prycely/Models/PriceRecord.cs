@@ -14,6 +14,8 @@ namespace Prycely.Models
 
         public bool IsAvailable { get; set; } = true;
 
+        public DateTime UpdatedAt { get; set; } = DateTime.UtcNow;
+
         public Guid ProductId { get; set; }
         public Product Product { get; set; } = null!;
 
