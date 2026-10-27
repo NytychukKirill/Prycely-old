@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace Prycely.Models
+namespace Prycely.Shared.Models
 {
     public class Store
     {

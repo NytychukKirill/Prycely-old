@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
-using Prycely.Data;
-using Prycely.Services;
+using Prycely.Parser.Services;
+using Prycely.Shared.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 

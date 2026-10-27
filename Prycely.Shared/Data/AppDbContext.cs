@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using Prycely.Models;
+using Prycely.Shared.Models;
 
-namespace Prycely.Data
+namespace Prycely.Shared.Data
 {
     public class AppDbContext : DbContext
     {

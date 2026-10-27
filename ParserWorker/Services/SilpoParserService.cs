@@ -1,9 +1,9 @@
-﻿using Prycely.Data;
-using Prycely.Models;
+﻿using Prycely.Models;
 using System.Text.Json;
 using Microsoft.EntityFrameworkCore;
+using Prycely.Shared.Data;
 
-namespace Prycely.Services
+namespace Prycely.Parser.Services
 {
     public class SilpoParserService
     {

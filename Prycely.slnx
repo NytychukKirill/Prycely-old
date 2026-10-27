@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="Prycely/Prycely.csproj" />
+  <Project Path="ParserWorker/Prycely.ParserWorker.csproj" Id="dcc7af30-af2d-4209-9989-fba48ce47eaf" />
+  <Project Path="Prycely.Shared/Prycely.Shared.csproj" Id="229329b3-627c-4d07-9345-42f1e8ae2eea" />
+  <Project Path="Prycely/Prycely.API.csproj" />
 </Solution>
